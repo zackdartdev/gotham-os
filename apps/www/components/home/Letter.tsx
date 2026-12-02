@@ -71,7 +71,7 @@ export function Letter() {
               </a>
             </li>
             <li>
-              <a href="mailto:contato.zackstudio@gmail.com">contato.zackstudio@gmail.com</a>
+              <a href="mailto:contato.zacklab@gmail.com">contato.zacklab@gmail.com</a>
             </li>
             <li>
               <a href="https://github.com/zackdartdev" target="_blank" rel="noopener noreferrer">

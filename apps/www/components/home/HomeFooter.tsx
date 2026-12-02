@@ -75,7 +75,7 @@ const COLUMNS: Group[] = [
     links: [
       ["Sobre Isaac Lamego", "/#fundador"],
       ["WhatsApp Corporativo", "https://wa.me/5521990315582"],
-      ["contato.zackstudio@gmail.com", "mailto:contato.zackstudio@gmail.com"],
+      ["contato.zacklab@gmail.com", "mailto:contato.zacklab@gmail.com"],
       ["GitHub", "https://github.com/zackdartdev"],
     ],
   },
