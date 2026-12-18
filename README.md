@@ -1,23 +1,29 @@
-# Echo UI · laboratório de componentes React
+# GothamOS
 
-Esta cópia de estudo preserva o projeto Echo UI, de Nawwara Studio, e a [licença MIT](LICENSE). Apesar do nome do repositório, o checkout atual contém a biblioteca de componentes e suas ferramentas. As [notas de estudo](NOTAS-DO-PROPRIETARIO.md) registram a investigação sobre interfaces, percepção e agentes.
+**[Open the current GothamOS demo](https://gothamos-neural-studio.vercel.app)**
 
-## Desenvolvimento local
+GothamOS explores how teams can use local AI for audit reviews, contracts and ERP workflows. Use the live demo above to explore the current product.
 
-Use Node.js 22 ou mais recente e pnpm 9.15.0 na raiz do workspace.
+## Historical source snapshot
+
+The files in this repository predate the current product. They contain a UI study based on Echo UI by Nawwara Studio. The commands below run that study locally. They do not reproduce the current GothamOS deployment.
+
+[MIT license](LICENSE) · [Study notes](NOTAS-DO-PROPRIETARIO.md)
+
+### Local development
+
+Use Node.js 22 or later and pnpm 9.15.0 at the workspace root.
 
 ```sh
 pnpm install --frozen-lockfile
-# Verifica tipos, lint, registro de componentes e testes
+# Check types, lint, build the component registry and run tests
 pnpm check
 pnpm dev
 ```
 
-### Como investigar um componente
+If a component works on the site but fails after CLI installation, compare its local source against the registry output. Start at [packages/cli](packages/cli/), inspect `pnpm build:registry` and run `pnpm smoke`. To test browser interactions, install the Playwright browsers and run `pnpm test:e2e`.
 
-Se um componente funciona no site e falha depois da instalação pela CLI, compare o código local com o que o registro entrega. Comece em [packages/cli](packages/cli/) e acompanhe a saída de `pnpm build:registry`. Em seguida, execute `pnpm smoke`. Para investigar interação no navegador, use `pnpm test:e2e` com os navegadores do Playwright instalados.
-
-## Documentação original do Echo UI
+## Original Echo UI documentation
 
 > Echo UI is a tactile React component library, and the design system that keeps your AI agent on-brand.
 
