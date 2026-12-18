@@ -1,6 +1,23 @@
-# Echo UI
+# Echo UI · laboratório de componentes React
 
-> Réplica privada de estudo e experimentação. Para a visão técnica do proprietário sobre engenharia de IA, sistemas de design, neurociência e neurotecnologia, leia [NOTAS-DO-PROPRIETARIO.md](./NOTAS-DO-PROPRIETARIO.md).
+Esta cópia de estudo preserva o projeto Echo UI, de Nawwara Studio, e a [licença MIT](LICENSE). Apesar do nome do repositório, o checkout atual contém a biblioteca de componentes e suas ferramentas. As [notas de estudo](NOTAS-DO-PROPRIETARIO.md) registram a investigação sobre interfaces, percepção e agentes.
+
+## Desenvolvimento local
+
+Use Node.js 22 ou mais recente e pnpm 9.15.0 na raiz do workspace.
+
+```sh
+pnpm install --frozen-lockfile
+# Verifica tipos, lint, registro de componentes e testes
+pnpm check
+pnpm dev
+```
+
+### Como investigar um componente
+
+Se um componente funciona no site e falha depois da instalação pela CLI, compare o código local com o que o registro entrega. Comece em [packages/cli](packages/cli/) e acompanhe a saída de `pnpm build:registry`. Em seguida, execute `pnpm smoke`. Para investigar interação no navegador, use `pnpm test:e2e` com os navegadores do Playwright instalados.
+
+## Documentação original do Echo UI
 
 > Echo UI is a tactile React component library, and the design system that keeps your AI agent on-brand.
 
